@@ -1,0 +1,17 @@
+# ClipCraft AI — Backend dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.1
+aiofiles==24.1.0
+faster-whisper==1.1.0           # AI caption transcription (CPU-friendly, CTranslate2)
+requests==2.34.2                # required by faster-whisper for model downloads
+yt-dlp==2026.7.4                # import videos from YouTube (and other) URLs
+
+# --- Future / optional (uncomment when wiring these features) ---
+# celery==5.4.0                 # Distributed job queue (replaces in-memory store)
+# redis==5.2.1                  # Celery broker + result backend / pub-sub
+# sqlalchemy==2.0.36            # Persistence layer (PostgreSQL)
+# psycopg[binary]==3.2.3        # PostgreSQL driver
+# boto3==1.35.90                # Cloud storage (AWS S3)
